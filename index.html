@@ -10,7 +10,7 @@
             PHD - 
                     phdsky
     </title>
-    <meta name="description" content="PHD — 视觉算法、模型部署与技术文章。">
+    <meta name="description" content="PHD — 计算机视觉与模型部署。">
     
 <link rel="stylesheet" href="/css/style.css">
 
@@ -56,15 +56,15 @@
 <div class="profile-draft" id="profile-top">
   
 
-  <section class="pd-hero" aria-labelledby="pd-name">
+  <section class="pd-hero" id="about" aria-labelledby="pd-name">
     <div class="pd-hero-copy">
       <p class="pd-eyebrow">ENGINEERING / VISION / RESEARCH</p>
       <h1 id="pd-name">PHD</h1>
-      <h2>视觉算法与智能系统</h2>
-      <p class="pd-introduction">视觉感知、时序建模、模型部署与实验评测。技术文章与论文精读涵盖视觉跟踪、多模态理解和具身智能。</p>
+      <h2>计算机视觉与模型部署</h2>
+      <p class="pd-introduction">关注多目标跟踪、多视角感知和模型量化。</p>
       <div class="pd-actions">
-        <a class="pd-button pd-primary" href="#engineering">工程与算法 <span aria-hidden="true">↗</span></a>
-        <a class="pd-button pd-secondary" href="#contact">联系方式 <span aria-hidden="true">→</span></a>
+        <a class="pd-button pd-primary" href="#engineering">技术方向 <span aria-hidden="true">↗</span></a>
+        <a class="pd-button pd-secondary" id="contact" href="https://github.com/phdsky" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </div>
     <aside class="pd-focus" aria-label="研究与工程方向">
@@ -83,7 +83,7 @@
 
   <section class="pd-section" id="engineering" aria-labelledby="pd-engineering-title">
     <div class="pd-section-heading pd-engineering-heading">
-      <div><p class="pd-eyebrow">ENGINEERING & ALGORITHMS</p><h2 id="pd-engineering-title">从算法到系统落地</h2></div>
+      <div><p class="pd-eyebrow">ENGINEERING & ALGORITHMS</p><h2 id="pd-engineering-title">技术方向</h2></div>
     </div>
     <div class="pd-capabilities">
       
@@ -105,9 +105,9 @@
       
       <article class="pd-capability">
         <span class="pd-small-index">03</span>
-        <h3>问题建模与方法分析</h3>
-        <p>空间表示、几何约束与时序建模中的方法比较。</p>
-        <div class="pd-topic-list"><span>问题建模</span><span>方法比较</span><span>文献分析</span></div>
+        <h3>三维感知</h3>
+        <p>多视角图像、鸟瞰图（BEV）表示与时序融合。</p>
+        <div class="pd-topic-list"><span>多视角感知</span><span>视觉几何</span><span>BEV</span></div>
         <a class="pd-text-link" href="/posts/2026/BEV_Transformer_Perception_Unified_Framework/" >BEV 与 Transformer 专题 <span aria-hidden="true">↗</span></a>
       </article>
       
@@ -115,13 +115,13 @@
   </section>
 
   <section class="pd-section" id="writing" aria-labelledby="pd-writing-title">
-    <div class="pd-section-heading"><div><p class="pd-eyebrow">SELECTED WRITING</p><h2 id="pd-writing-title">技术文章</h2></div><a class="pd-text-link" href="/blog/">全部文章 <span aria-hidden="true">↗</span></a></div>
-    <div class="pd-writing-toolbar"><div class="pd-filters" role="group" aria-label="按文章主题筛选"><button type="button" class="pd-filter is-active" data-writing-filter="全部" aria-pressed="true">全部</button><button type="button" class="pd-filter" data-writing-filter="算法理解" aria-pressed="false">算法理解</button><button type="button" class="pd-filter" data-writing-filter="工程方法" aria-pressed="false">工程方法</button><button type="button" class="pd-filter" data-writing-filter="前沿探索" aria-pressed="false">前沿探索</button></div><a href="/papers/" class="pd-reading-link">论文精读归档 ↗</a></div>
+    <div class="pd-section-heading"><div><p class="pd-eyebrow">WRITING</p><h2 id="pd-writing-title">技术文章</h2></div><a class="pd-text-link" href="/blog/">全部文章 <span aria-hidden="true">↗</span></a></div>
+    <div class="pd-writing-toolbar"><div class="pd-filters" role="group" aria-label="按文章主题筛选"><button type="button" class="pd-filter is-active" data-writing-filter="全部" aria-pressed="true">全部</button><button type="button" class="pd-filter" data-writing-filter="算法理解" aria-pressed="false">算法理解</button><button type="button" class="pd-filter" data-writing-filter="工程方法" aria-pressed="false">工程方法</button><button type="button" class="pd-filter" data-writing-filter="前沿探索" aria-pressed="false">前沿探索</button></div><a href="/papers/" class="pd-reading-link">论文归档 ↗</a></div>
     <div class="pd-article-list" aria-live="polite">
       
       <a class="pd-article" href="/posts/2026/Transformer_Computation_From_Attention_to_Looped_Reasoning/" data-writing-category="算法理解">
         <span class="pd-article-index">01</span>
-        <div class="pd-article-copy"><div class="pd-article-meta"><span>算法理解</span><span>专题综述</span><span>2026.10</span></div><h3>Transformer 的算力之争：从堆叠深度到循环推理<span></span></h3><p>一道题需要先找出几个条件，再沿着条件推导，最后检查有没有矛盾。一个语言模型可以把这些步骤写出来，也可以在内部表示上多做几轮计算。两种方式都增加了思考的机会，却把计算放在了不同地方。</p></div>
+        <div class="pd-article-copy"><div class="pd-article-meta"><span>算法理解</span><span>专题综述</span><span>2026.10</span></div><h3>Transformer 的算力之争<span>从堆叠深度到循环推理</span></h3><p>比较增加网络层数、生成推理步骤和重复计算隐状态三种方式。</p></div>
         <span class="pd-article-arrow" aria-hidden="true">↗</span>
       </a>
       
@@ -139,29 +139,15 @@
       
       <a class="pd-article" href="/posts/2026/Geometry_World_Model_Occupancy_Object_Centric_Driving/" data-writing-category="算法理解">
         <span class="pd-article-index">04</span>
-        <div class="pd-article-copy"><div class="pd-article-meta"><span>算法理解</span><span>专题综述</span><span>2026.06</span></div><h3>从 Sparse Queries 到 4D Geometry：自动驾驶世界模型的新表示栈<span></span></h3><p>自动驾驶不只是识别前方有什么物体，还要判断空间是否可通行、物体如何运动、自车未来应该怎么开。围绕这个目标，近年的技术路线正在从“检测物体”扩展到“理解三维世界”：以 SparseDrive &amp;#...</p></div>
+        <div class="pd-article-copy"><div class="pd-article-meta"><span>算法理解</span><span>专题综述</span><span>2026.06</span></div><h3>从 Sparse Queries 到 4D Geometry<span>自动驾驶世界模型的新表示栈</span></h3><p>比较稀疏查询、占用网格和四维几何对道路场景及物体运动的表示。</p></div>
         <span class="pd-article-arrow" aria-hidden="true">↗</span>
       </a>
       
     </div>
   </section>
 
-  <section class="pd-section pd-about" id="about" aria-labelledby="pd-about-title">
-    <div><p class="pd-eyebrow">ABOUT</p><h2 id="pd-about-title">背景</h2></div>
-    <div class="pd-about-copy">
-      <p>技术方向包括视觉感知、时序建模和模型部署。</p>
-      <p>本站收录视觉感知、跟踪与量化部署相关技术文章，以及多模态理解、具身智能相关专题和论文精读。</p>
-      <div class="pd-about-facts"><span>工程 <strong>视觉算法 · 模型部署</strong></span><span>文章 <strong>技术专题 · 论文精读</strong></span></div>
-    </div>
-  </section>
-
-  <section class="pd-section pd-contact" id="contact" aria-labelledby="pd-contact-title">
-    <div><p class="pd-eyebrow">CONTACT</p><h2 id="pd-contact-title">联系方式</h2><p>GitHub · @phdsky</p><div class="pd-contact-topics"><span>视觉跟踪</span><span>模型部署</span><span>多模态理解</span><span>具身智能</span></div></div>
-    <a class="pd-button pd-primary" href="https://github.com/phdsky" target="_blank" rel="noopener noreferrer">GitHub 主页 <span aria-hidden="true">↗</span></a>
-  </section>
-
   
-  <div class="pd-bottom-line"><span>© 2026 PHD</span><a href="https://github.com/phdsky" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+  <div class="pd-bottom-line"><span>© 2026 PHD</span></div>
 </div>
 <script>
 (function() {
